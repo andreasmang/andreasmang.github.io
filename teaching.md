@@ -20,11 +20,11 @@ We study each topic from two angles: mathematically, by deriving algorithms and 
 
 **Textbooks:** Börgers, *Introduction to Numerical Linear Algebra*, SIAM (2022); Trefethen and Bau, *Numerical Linear Algebra*, SIAM (2022); Boyd and Vandenberghe, *Introduction to Applied Linear Algebra*, Cambridge (2018).
 
-**Syllabus:** The syllabus will be posted on <a href="https://canvas.tufts.edu">Canvas</a> at the start of the semester.
+**Syllabus:** A tentative syllabus is available [here (PDF)](/assets/docs/syllabi/2027SP-math126-syllabus.pdf). The final syllabus will be posted on <a href="https://canvas.tufts.edu">Canvas</a> at the start of the semester.
 
-**Class Time & Place:** TBD
+**Class Time & Place:** MW 1:30PM&ndash;2:45PM in 574 Boston Avenue, Room 204
 
-**Office Hours:** TBD
+**Office Hours:** MW 3:00PM&ndash;4:00PM or by appointment (<a href="mailto:andreas.mang@tufts.edu">andreas.mang@tufts.edu</a>)
 
 Code examples will be available at [github.com/andreasmang/alan](https://github.com/andreasmang/alan).
 
