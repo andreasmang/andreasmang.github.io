@@ -1,0 +1,16 @@
+---
+title: Page not found
+permalink: /404.html
+sitemap: false
+---
+<script>
+  // CLAIRE moved to the SCOPA Group (12/2026): pages of its old website, e.g.
+  // /claire/README-INSTALL/, go to the same page of the new one
+  if (location.pathname.indexOf("/claire/") === 0) {
+    location.replace("https://scopagroup.github.io" + location.pathname + location.search + location.hash);
+  }
+</script>
+
+<h1>Page not found</h1>
+<p>The page you are looking for does not exist. Go to the <a href="{{ '/' | relative_url }}">home page</a>.</p>
+<p>The website of CLAIRE is now at <a href="https://scopagroup.github.io/claire/">scopagroup.github.io/claire</a>.</p>
