@@ -4,29 +4,7 @@ title: Teaching
 description: Courses taught by Andreas Mang, with syllabi and recommended references.
 ---
 
-Below you can find a list of courses I am currently teaching as well as courses I have taught in the past. Courses marked with a **\*** are new courses I have developed.
-
-### Current Courses (Tufts University, Fall 2026)
-
-**MATH 166 &ndash; Statistics**
-
-**Course Description:** Whenever we estimate a quantity from data, we have to ask how good the estimate is. How large is the error? How confident can we be in the result? Is an observed effect real, or could it be due to chance? This course covers the mathematical foundations of statistics that answer these questions: how to construct estimators, how to quantify their uncertainty, and how to draw conclusions from data.
-
-Topics include a review of probability, including the law of large numbers and the central limit theorem; the basics of statistical inference; estimation of distribution functions and statistical functionals; the method of moments and maximum likelihood estimation; bias, variance, and mean squared error; confidence intervals and the delta method; hypothesis testing and p-values; tests for independence; Bayesian inference; and linear and nonparametric regression.
-
-We study each topic from two angles: mathematically, by deriving estimators and proving their properties, and computationally, by using simulations in Python, MATLAB, or R to check analytical results. There are two midterm exams and a cumulative final exam.
-
-**Prerequisites:** MATH 165 or EE 104 (credit or concurrent enrollment), or graduate standing.
-
-**Textbook:** Wasserman, *All of Statistics*, Springer (2005).
-
-**Syllabus:** The syllabus is posted on <a href="https://canvas.tufts.edu">Canvas</a>.
-
-**Class Time & Place:** MW 4:30PM&ndash;5:45PM in Joyce Cummings Center (JCC), Room 180
-
-**Office Hours:** MW 2:00PM&ndash;3:00PM or by appointment (<a href="mailto:andreas.mang@tufts.edu">andreas.mang@tufts.edu</a>)
-
-Code examples are available at [github.com/andreasmang/stan](https://github.com/andreasmang/stan).
+Below you can find a list of my upcoming courses as well as courses I have taught in the past. Courses marked with a **\*** are new courses I have developed.
 
 ### Upcoming Courses (Tufts University, Spring 2027)
 
@@ -49,6 +27,31 @@ We study each topic from two angles: mathematically, by deriving algorithms and 
 **Office Hours:** TBD
 
 Code examples will be available at [github.com/andreasmang/alan](https://github.com/andreasmang/alan).
+
+### Past Courses (Tufts University)
+
+<details markdown="1">
+<summary>MATH 166 &ndash; Statistics</summary>
+
+Whenever we estimate a quantity from data, we have to ask how good the estimate is. How large is the error? How confident can we be in the result? Is an observed effect real, or could it be due to chance? This course covers the mathematical foundations of statistics that answer these questions: how to construct estimators, how to quantify their uncertainty, and how to draw conclusions from data.
+
+Topics include a review of probability, including the law of large numbers and the central limit theorem; the basics of statistical inference; estimation of distribution functions and statistical functionals; the method of moments and maximum likelihood estimation; bias, variance, and mean squared error; confidence intervals and the delta method; hypothesis testing and p-values; tests for independence; Bayesian inference; and linear regression.
+
+We study each topic from two angles: mathematically, by deriving estimators and proving their properties, and computationally, by using simulations in Python, MATLAB, or R to check analytical results. There are two midterm exams and a cumulative final exam.
+
+**Prerequisites:** MATH 165 or EE 104 (credit or concurrent enrollment), or graduate standing.
+
+**Textbook:** Wasserman, *All of Statistics*, Springer (2005).
+
+Code examples are available at [github.com/andreasmang/stan](https://github.com/andreasmang/stan).
+
+**Semesters taught:**
+
+| Semester | Syllabus |
+|----------|----------|
+| Fall 2026 | [Syllabus (PDF)](/assets/docs/syllabi/2026FA-math166-syllabus.pdf) |
+
+</details>
 
 ### Past Courses (University of Houston)
 
