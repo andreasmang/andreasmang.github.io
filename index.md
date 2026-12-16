@@ -74,7 +74,7 @@ Information on open positions, graduate and undergraduate advising, and **letter
 - Co-organized (with L. Cappanera, Y. He, and M. Wang) the CBMS Conference "Research at the Interface of Applied Mathematics and Machine Learning" (NSF Award DMS-2430460), University of Houston, December 8&ndash;12, 2025.
 - Attended the IMSI workshop "Optimal Control and Decision Making Under Uncertainty for Digital Twins" in Chicago, IL, October 27&ndash;31, 2025.
 - Co-organized (with E. Hartman and N. Charon (UHouston)) a mini-symposium on "Recent Advances in High-Dimensional and Geometric Data Analysis" at the 2025 SIAM TX-LA Annual Meeting in Austin, TX, September 26&ndash;28, 2025.
-- Jannatul Chhoa successfully defended her dissertation.
+- Jannatul Chhoa successfully defended her dissertation in August 2025.
 - Co-organized ChAMELEON summer school at the University of Houston, TX, August 11&ndash;15, 2025.
 - Attended SIAM AN25 in Montreal, Quebec, Canada, July 28&ndash;August 1, 2025.
 - Co-organized (with A. K. Saibaba (NCState)) a mini-symposium on "Data- and Model-driven Approaches for Inverse Problems" at SIAM AN25 in Montreal.

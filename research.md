@@ -4,7 +4,7 @@ title: Research
 description: "Research of Andreas Mang: inverse problems, PDE-constrained optimization, scientific machine learning, and scalable algorithms."
 ---
 
-I am a member of the Computational and Applied Mathematics group. I am the head of the **SCOPA** (Scientific Computing, Optimization, and Parallel Algorithms) lab. You can find more information on the [SCOPA webpage](https://scopagroup.github.io). A list of my publications is available [here](/publications/), and a list of my [talks](/vitae/#talks) is on the vitae page.
+I am a member of the Computational and Applied Mathematics group. I am the head of the **SCOPA** (Simulation, Calibration, Optimization, Prediction & Analysis) group. You can find more information on the [SCOPA webpage](https://scopagroup.github.io). A list of my publications is available [here](/publications/), and a list of my [talks](/vitae/#talks) is on the vitae page.
 
 My key research areas include:
 
@@ -40,7 +40,7 @@ The goal of my research is the design of principled and scalable algorithms at t
 <summary>Click to expand</summary>
 
 - Jannatul Chhoa, PhD Student (co-advised with Dr. He), 2021&ndash;2025
-- Dinh Binh Le, Undergraduate Student (2025 SURF Recipient)
+- Dinh Binh Le, Undergraduate Student (2025 SURF Recipient), Summer 2025
 - Radmir Sultamuratov, PhD Student (co-advised with Dr. Azencott), 2021&ndash;2024
 - Mayank Konduri, High School Student, 2023&ndash;2024
 - Anjalee Nair, Undergraduate Student (2024 SURF Recipient), Summer 2024
@@ -68,9 +68,9 @@ The goal of my research is the design of principled and scalable algorithms at t
 This work is supported by the following awards:
 - NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845) (CAREER Award; 2022-2027)
 - NSF Award [DMS-2430460](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2430460) (2025)
-- NSF Award [DMS-2012825](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2012825) (2020-2023)
-- NSF Award [DMS-2009923](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2009923) (2020-2023)
-- NSF Award [DMS-1854853](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1854853) (2019-2022)
-- Simons Foundation Award 586055 (2019)
+- NSF Award [DMS-2012825](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2012825) (2020-2025)
+- NSF Award [DMS-2009923](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2009923) (2020-2024)
+- NSF Award [DMS-1854853](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1854853) (2019-2023)
+- Simons Foundation Award 586055 (2018-2019)
 - NVIDIA Corporation
 - UH DOR GEAR Award 2025

@@ -24,7 +24,7 @@
 
 - title: "VPreg: An optimal control formulation for diffeomorphic image registration based on the variational principle grid generation method"
   authors: "with Zhongjie Zhou, Bao Zhao & Guojun Liao"
-  venue: "SIAM Journal on Imaging Sciences"
+  venue: "SIAM Journal on Imaging Sciences (in press)"
   year: 2026
   arxiv: "https://arxiv.org/abs/2510.13109"
   category: "preprint"
@@ -62,7 +62,7 @@
 
 - title: "Rare events analysis and computation for stochastic evolution of bacterial populations"
   authors: "with Yingxue Su, Brett Geiger, Ilya Timofeyev & Robert Azencott"
-  venue: "Stochastic Analysis and Applications, 2025"
+  venue: "Stochastic Analysis and Applications, 43(1):1-29, 2025"
   year: 2025
   doi: "https://doi.org/10.1080/07362994.2024.2422913"
   arxiv: "https://arxiv.org/abs/2308.14135"
@@ -70,7 +70,7 @@
 
 - title: "Classification of deformable smooth shapes through geodesic flows of diffeomorphisms"
   authors: "with Hossein Dabirian, Radmir Sultamuratov, James Herring, Carlos El-Tallawi, William Zoghbi & Robert Azencott"
-  venue: "Journal of Mathematical Imaging and Vision, 2024"
+  venue: "Journal of Mathematical Imaging and Vision, 66(6):1033-1059, 2024"
   year: 2024
   doi: "https://doi.org/10.1007/s10851-024-01211-z"
   arxiv: "https://arxiv.org/abs/2211.02530"
@@ -180,13 +180,13 @@
 
 - title: "PDE-constrained optimization in medical image analysis"
   authors: "with Amir Gholami, Christos Davatzikos & George Biros"
-  venue: "Optimization and Engineering, 19:765-812, 2018"
+  venue: "Optimization and Engineering, 19(3):765-812, 2018"
   year: 2018
   doi: "https://doi.org/10.1007/s11081-018-9390-9"
   arxiv: "https://arxiv.org/abs/1803.00058"
   category: "journal"
 
-- title: "A Lagrangian Gauss-Newton-Krylov solver for intensity- and mass-preserving diffeomorphic image registration"
+- title: "A Lagrangian Gauss-Newton-Krylov solver for mass- and intensity-preserving diffeomorphic image registration"
   authors: "with Lars Ruthotto"
   venue: "SIAM Journal on Scientific Computing, 39(5):B860-B885, 2017"
   year: 2017
@@ -217,9 +217,9 @@
   arxiv: "https://arxiv.org/abs/1503.00757"
   category: "journal"
 
-- title: "An inverse problem formulation for parameter estimation of a reaction-diffusion model for low grade gliomas"
+- title: "An inverse problem formulation for parameter estimation of a reaction-diffusion model of low grade gliomas"
   authors: "with Amir Gholami & George Biros"
-  venue: "Journal of Mathematical Biology, 72(1):409-433, 2016"
+  venue: "Journal of Mathematical Biology, 72(1-2):409-433, 2016"
   year: 2016
   doi: "https://doi.org/10.1007/s00285-015-0888-x"
   arxiv: "https://arxiv.org/abs/1408.6221"
@@ -250,7 +250,7 @@
 
 - title: "Biophysical modeling of brain tumor progression: From unconditionally stable explicit time integration to an inverse problem with parabolic PDE constraints for model calibration"
   authors: "with A. Toma, T. A. Schuetz, S. Becker, C. Mohr, T. Eckey, D. Petersen & T. M. Buzug"
-  venue: "Medical Physics, 39(7):4444-4460, 2012"
+  venue: "Medical Physics, 39(7):4444-4459, 2012"
   year: 2012
   doi: "https://doi.org/10.1118/1.4722749"
   category: "journal"
