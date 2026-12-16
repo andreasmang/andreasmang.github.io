@@ -8,7 +8,7 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 <div class="home-grid">
 <div class="home-bio">
 
-<h3>Professional Appointments</h3>
+<h2>Professional Appointments</h2>
 
 <table>
   <thead>
@@ -21,7 +21,7 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
   </tbody>
 </table>
 
-<h3>Professional Preparation</h3>
+<h2>Professional Preparation</h2>
 
 <table>
   <thead>
@@ -35,20 +35,21 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 
 </div>
 <div class="home-photo">
-  <img src="/assets/images/profile.jpg" alt="Andreas Mang" class="profile-img">
+  <img src="/assets/images/profile.jpg" alt="Andreas Mang" class="profile-img" width="604" height="806">
 </div>
 </div>
 
-<h3>Other Positions and Activities</h3>
+<h2>Other Positions and Activities</h2>
 
 <ul>
   <li>Co-Chair of SIAM MDS, Salt Lake City, Utah (2026)</li>
+  <li>Guest Editor, Journal of Numerical Mathematics, special issue in memory of Ronald H. W. Hoppe (2026)</li>
   <li>Member of the SIAM Coordinating Committee for the Joint Mathematics Meeting (since 2025)</li>
   <li>Associate Editor, Advances in Continuous and Discrete Models (since 2023)</li>
   <li>Associate Editor, AIMS Journal of Numerical Algebra, Control and Optimization (since 2021)</li>
 </ul>
 
-<h3>Conferences, Workshops, and Schools Organized</h3>
+<h2>Conferences, Workshops, and Schools Organized</h2>
 
 <ul>
   <li>Co-Organizer, BIRS/CMO Workshop &ldquo;Integrating Data- and Physics-Driven Methods for Decision Making under Uncertainty&rdquo;, Casa Matem&aacute;tica Oaxaca (2026)</li>
@@ -66,16 +67,17 @@ Andreas Mang is an Associate Professor at the Department of Mathematics of Tufts
 
 </details>
 
-<h3 id="talks">Talks</h3>
+<h2 id="talks">Talks</h2>
 
 <p>Invited seminars and conference talks, listed most recent first.</p>
 
 <details markdown="1">
 <summary>Click to expand</summary>
 
+- *Scalable inversion and learning with differential equations.* OGSM, Tufts University, Medford, MA, 2026.
 - *Tensor-based surrogate models for parametric brain tumor growth dynamics.* WCCM-ECCOMAS, Munich, DE, 2026.
-- *A generalized alternating nonlinear GMRES acceleration method.* ILAS26, Virginia Tech, Blacksburg, VA, 2026.
 - *Integrating data- and physics-driven methods for decision making under uncertainty.* BIRS Workshop, Casa Matem&aacute;tica Oaxaca, MX, 2026.
+- *A generalized alternating nonlinear GMRES acceleration method.* ILAS26, Virginia Tech, Blacksburg, VA, 2026.
 - *Manifold-valued data: classification, clustering, and embeddings.* Texas A&M University&ndash;Corpus Christi, TX, 2026.
 - *Principled computational methods informed by Riemannian geometry.* Rice University, Houston, TX, 2026.
 - *Principled algorithms for model- and data-driven discovery.* HPE Data Science Institute, University of Houston, 2026.
@@ -168,7 +170,7 @@ Andreas Mang is an Associate Professor at the Department of Mathematics of Tufts
 
 </details>
 
-<h3>Memberships</h3>
+<h2>Memberships</h2>
 
 <ul>
   <li>Society for Industrial and Applied Mathematics (SIAM)</li>

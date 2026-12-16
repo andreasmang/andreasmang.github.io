@@ -5,7 +5,7 @@ heading: Programs, Workshops & Conferences
 description: Conferences, workshops, and summer schools organized by Andreas Mang, including SIAM MDS26.
 ---
 
-### 2026 SIAM MDS
+## 2026 SIAM MDS
 
 **SIAM Conference on Mathematics of Data Science (MDS26)**
 
@@ -15,9 +15,9 @@ Salt Palace Convention Center, Salt Lake City, Utah, November 16&ndash;20, 2026
 
 [Conference webpage](https://www.siam.org/mds26) &middot; [Conference flyer](/assets/docs/MDS26-flyer.pdf)
 
-<p class="announcement" markdown="1">**New in SIAM News:** [*MDS26 asks how artificial intelligence is changing the mathematics of data science*](https://www.siam.org/publications/siam-news/articles/mds26-asks-how-artificial-intelligence-is-changing-the-mathematics-of-data-science/), an article on the conference by the organizing committee co-chairs A. Mang, R. Morrison, and R. Willett.</p>
+<p class="announcement" markdown="1">**In SIAM News:** [*MDS26 asks how artificial intelligence is changing the mathematics of data science*](https://www.siam.org/publications/siam-news/articles/mds26-asks-how-artificial-intelligence-is-changing-the-mathematics-of-data-science/), an article on the conference by the organizing committee co-chairs A. Mang, R. Morrison, and R. Willett.</p>
 
-MDS26 is the conference of the [SIAM Activity Group on Data Science](https://www.siam.org/get-involved/connect-with-a-community/activity-groups/data-science/). It brings together researchers and practitioners from academia, industry, government, and the national laboratories to explore advances in the mathematical foundations of data science. Presentations highlighted advances in mathematical, statistical, and computational methods that shape how data are analyzed, modeled, and used to inform decision-making, spanning foundational theory through real-world applications. A particular focus of this edition was the mathematics of data science in high dimensions, with topics such as dimensionality reduction and embeddings, scalability and parallel algorithms, and algebraic and geometric data analysis.
+MDS26 is the conference of the [SIAM Activity Group on Data Science](https://www.siam.org/get-involved/connect-with-a-community/activity-groups/data-science/). It brought together researchers and practitioners from academia, industry, government, and the national laboratories to explore advances in the mathematical foundations of data science. Presentations highlighted advances in mathematical, statistical, and computational methods that shape how data are analyzed, modeled, and used to inform decision-making, spanning foundational theory through real-world applications. A particular focus of this edition was the mathematics of data science in high dimensions, with topics such as dimensionality reduction and embeddings, scalability and parallel algorithms, and algebraic and geometric data analysis.
 
 MDS26 was held jointly with the SIAM Conference on Imaging Science (IS26) and the SIAM International Conference on Data Mining (SDM26).
 
@@ -56,11 +56,9 @@ MDS26 was held jointly with the SIAM Conference on Imaging Science (IS26) and th
 
 </details>
 
-Please check the [conference webpage](https://www.siam.org/mds26) for submission and registration deadlines. We invite you to join MDS26 to engage with emerging ideas, share insights, and help define the next generation of mathematics for data science.
-
 ---
 
-### 2026 BIRS Workshop
+## 2026 BIRS Workshop
 
 **Integrating Data- and Physics-Driven Methods for Decision Making under Uncertainty**
 
@@ -70,11 +68,11 @@ Casa Matem&aacute;tica Oaxaca, May 31&ndash;June 5, 2026
 
 [Workshop webpage](https://www.birs.ca/events/2026/5-day-workshops/26w5632)
 
-This five-day workshop brings together researchers from scientific computing, optimization, statistics, and machine learning to explore the integration of data-driven and physics-based methods for decision making under uncertainty. The aim is to foster new collaborations and identify open challenges at the intersection of these fields, with applications in science and engineering.
+This five-day workshop brought together researchers from scientific computing, optimization, statistics, and machine learning to explore the integration of data-driven and physics-based methods for decision making under uncertainty. The aim was to foster new collaborations and identify open challenges at the intersection of these fields, with applications in science and engineering.
 
 ---
 
-### 2025 CBMS AMML Conference
+## 2025 CBMS AMML Conference
 
 **CBMS Conference: Research at the Interface of Applied Mathematics and Machine Learning**
 
@@ -92,7 +90,7 @@ An article describing the conference can be found here: <a href="https://www.sia
 
 ---
 
-### 2025 ChAMELEON Summer School
+## 2025 ChAMELEON Summer School
 
 **Computational and mAthematical MEthods in machine LEarning, Optimization and iNference (ChAMELEON)**
 
@@ -106,7 +104,7 @@ The ChAMELEON summer school provides training in computational and mathematical 
 
 ---
 
-### 2023 Dagstuhl Seminar
+## 2023 Dagstuhl Seminar
 
 **Inverse Biophysical Modeling and Machine Learning in Personalized Oncology**
 

@@ -34,7 +34,7 @@
   venue: "Journal of Numerical Mathematics, 34(4):685-724, 2026"
   year: 2026
   doi: "https://doi.org/10.1515/jnma-2025-0174"
-  arxiv: "https://doi.org/10.48550/arXiv.2510.08782"
+  arxiv: "https://arxiv.org/abs/2510.08782"
   category: "journal"
 
 - title: "A unified framework for lifted training and inversion approaches"
@@ -50,7 +50,7 @@
   venue: "SIAM Journal on Scientific Computing, 48(3):C415-C452, 2026"
   year: 2026
   doi: "https://doi.org/10.1137/24M1711480"
-  arxiv: "https://doi.org/10.48550/arXiv.2510.14197"
+  arxiv: "https://arxiv.org/abs/2510.14197"
   category: "journal"
 
 - title: "Fast k-means clustering in Riemannian manifolds via Fréchet maps: Applications to large-dimensional SPD matrices"
@@ -68,20 +68,20 @@
   arxiv: "https://arxiv.org/abs/2308.14135"
   category: "journal"
 
-- title: "Classification of Deformable Smooth Shapes Through Geodesic Flows of Diffeomorphisms"
+- title: "Classification of deformable smooth shapes through geodesic flows of diffeomorphisms"
   authors: "with Hossein Dabirian, Radmir Sultamuratov, James Herring, Carlos El-Tallawi, William Zoghbi & Robert Azencott"
   venue: "Journal of Mathematical Imaging and Vision, 2024"
   year: 2024
   doi: "https://doi.org/10.1007/s10851-024-01211-z"
-  arxiv: "https://doi.org/10.48550/arXiv.2211.02530"
+  arxiv: "https://arxiv.org/abs/2211.02530"
   category: "journal"
 
-- title: "CLAIRE: Scalable GPU-Accelerated Algorithms for Diffeomorphic Image Registration in 3D"
+- title: "CLAIRE: Scalable GPU-accelerated algorithms for diffeomorphic image registration in 3D"
   authors: ""
   venue: "Explorations in the Mathematics of Data Science. Applied and Numerical Harmonic Analysis, 167-215, 2024"
   year: 2024
   doi: "https://doi.org/10.1007/978-3-031-66497-7_8"
-  arxiv: "https://doi.org/10.48550/arXiv.2401.17493"
+  arxiv: "https://arxiv.org/abs/2401.17493"
   category: "bookchapter"
 
 - title: "An operator-splitting approach for variational optimal control formulations for diffeomorphic shape matching"
@@ -89,7 +89,7 @@
   venue: "Journal of Computational Physics, 493:112463, 2023"
   year: 2023
   doi: "https://doi.org/10.1016/j.jcp.2023.112463"
-  arxiv: "https://doi.org/10.48550/arXiv.2307.10114"
+  arxiv: "https://arxiv.org/abs/2307.10114"
   category: "journal"
 
 - title: "CLAIRE: Parallelized diffeomorphic image registration for large-scale biomedical imaging applications"
@@ -100,7 +100,7 @@
   arxiv: "https://arxiv.org/abs/2209.08189"
   category: "journal"
 
-- title: "Stochastic Neural Networks for Automatic Cell Tracking in Microscopy Image Sequences of Bacterial Colonies"
+- title: "Stochastic neural networks for automatic cell tracking in microscopy image sequences of bacterial colonies"
   authors: "with Saeed Sarmadi, Joel J. Winkle, Razan N. Alnahhas, Matthew R. Bennett, Kresimir Josic & Robert Azencott"
   venue: "Mathematical and Computational Applications, 27(2):22, 2022"
   year: 2022
@@ -108,12 +108,12 @@
   arxiv: "https://arxiv.org/abs/2104.13482"
   category: "journal"
 
-- title: "Diffeomorphic Shape Matching by Operator Splitting in 3D Cardiology Imaging"
+- title: "Diffeomorphic shape matching by operator splitting in 3D cardiology imaging"
   authors: "with Peng Zhang, Jiwen He, Robert Azencott, Carlos El-Tallawi & William Zoghbi"
   venue: "Journal of Optimization Theory and Applications, 188(1):143-168, 2021"
   year: 2021
   doi: "https://doi.org/10.1007/s10957-020-01789-5"
-  arxiv: "https://doi.org/10.48550/arXiv.2011.10165"
+  arxiv: "https://arxiv.org/abs/2011.10165"
   category: "journal"
 
 - title: "CLAIRE: Constrained large deformation diffeomorphic image registration on parallel computing architectures"
@@ -183,7 +183,7 @@
   venue: "Optimization and Engineering, 19:765-812, 2018"
   year: 2018
   doi: "https://doi.org/10.1007/s11081-018-9390-9"
-  arxiv: "https://doi.org/10.48550/arXiv.1803.00058"
+  arxiv: "https://arxiv.org/abs/1803.00058"
   category: "journal"
 
 - title: "A Lagrangian Gauss-Newton-Krylov solver for intensity- and mass-preserving diffeomorphic image registration"
@@ -199,7 +199,7 @@
   venue: "SIAM Journal on Scientific Computing, 39(6):B1064-B1101, 2017"
   year: 2017
   doi: "https://doi.org/10.1137/16M1070475"
-  arxiv: "https://doi.org/10.48550/arXiv.1604.02153"
+  arxiv: "https://arxiv.org/abs/1604.02153"
   category: "journal"
 
 - title: "A framework for scalable biophysics-based image analysis"

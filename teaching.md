@@ -6,7 +6,7 @@ description: Courses taught by Andreas Mang, with syllabi and recommended refere
 
 Below you can find a list of my upcoming courses as well as courses I have taught in the past. Courses marked with a **\*** are new courses I have developed.
 
-### Upcoming Courses (Tufts University, Spring 2027)
+## Upcoming Courses (Tufts University, Spring 2027)
 
 **MATH 126 / CS 126 &ndash; Numerical Linear Algebra**
 
@@ -28,7 +28,7 @@ We study each topic from two angles: mathematically, by deriving algorithms and 
 
 Code examples will be available at [github.com/andreasmang/alan](https://github.com/andreasmang/alan).
 
-### Past Courses (Tufts University)
+## Past Courses (Tufts University)
 
 <details markdown="1">
 <summary>MATH 166 &ndash; Statistics</summary>
@@ -53,9 +53,9 @@ Code examples are available at [github.com/andreasmang/stan](https://github.com/
 
 </details>
 
-### Past Courses (University of Houston)
+## Past Courses (University of Houston)
 
-#### Graduate Courses
+### Graduate Courses
 
 <details markdown="1">
 <summary>MATH 6397 &ndash; Computational and Mathematical Methods in Data Science*</summary>
@@ -130,7 +130,7 @@ Code examples are available at [github.com/andreasmang/optik](https://github.com
 
 </details>
 
-#### Undergraduate Courses
+### Undergraduate Courses
 
 <details markdown="1">
 <summary>MATH 3336 &ndash; Discrete Mathematics</summary>
@@ -169,7 +169,7 @@ Code examples are available at [github.com/andreasmang/axisb](https://github.com
 
 </details>
 
-### References
+## References
 
 Below you can find a few references that I recommend related to either my research or courses I teach.
 

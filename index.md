@@ -30,7 +30,7 @@ I am an *Associate Professor* at the **Department of Mathematics** at **Tufts Un
 
 </div>
 <div class="home-photo">
-<img src="/assets/images/profile-home.jpg" alt="Andreas Mang" class="profile-img">
+<img src="/assets/images/profile-home.jpg" alt="Andreas Mang" class="profile-img" width="512" height="677">
 </div>
 </div>
 
@@ -54,6 +54,7 @@ Information on open positions, graduate and undergraduate advising, and **letter
 <details markdown="1">
 <summary><strong>2026</strong></summary>
 
+- Gave a talk on &ldquo;Scalable Inversion and Learning with Differential Equations&rdquo; at the Organization of Graduate Students in Mathematics (OGSM), Department of Mathematics, Tufts University, December 2, 2026.
 - Co-chaired (with R. Morrison and R. Willett) the SIAM Conference on Mathematics of Data Science (MDS26), Salt Lake City, UT, November 16&ndash;20, 2026 (more info: [programs](/programs/)).
 - Attended the WCCM-ECCOMAS congress in Munich, Germany, July 19&ndash;24, 2026.
 - Co-organized (with R. White (Sandia), L. L. R. Ramirez, and T. Bui-Thanh) a [workshop](https://www.birs.ca/events/2026/5-day-workshops/26w5632) at Casa Matem&aacute;tica Oaxaca, May 31&ndash;June 5, 2026.
@@ -63,23 +64,24 @@ Information on open positions, graduate and undergraduate advising, and **letter
 - Co-organized (with R. White (Sandia)) a mini-symposium at SIAM UQ26 in Minneapolis, MN, March 22&ndash;25, 2026.
 - Gave a virtual talk at the HPE Data Science Institute, University of Houston, February 26, 2026.
 - Long-term visitor at the ICERM special semester in Providence, RI, January 20&ndash;April 24, 2026.
+- Gave a talk at the Joint Mathematics Meetings (JMM26), Washington, DC, January 2026.
 
 </details>
 
 <details markdown="1">
 <summary><strong>2025</strong></summary>
 
+- Co-organized (with L. Cappanera, Y. He, and M. Wang) the CBMS Conference "Research at the Interface of Applied Mathematics and Machine Learning" (NSF Award DMS-2430460), University of Houston, December 8&ndash;12, 2025.
 - Attended the IMSI workshop "Optimal Control and Decision Making Under Uncertainty for Digital Twins" in Chicago, IL, October 27&ndash;31, 2025.
 - Co-organized (with E. Hartman and N. Charon (UHouston)) a mini-symposium on "Recent Advances in High-Dimensional and Geometric Data Analysis" at the 2025 SIAM TX-LA Annual Meeting in Austin, TX, September 26&ndash;28, 2025.
 - Jannatul Chhoa successfully defended her dissertation.
-- Attended ICCOPT in Los Angeles, CA, July 19&ndash;24, 2025.
+- Co-organized ChAMELEON summer school at the University of Houston, TX, August 11&ndash;15, 2025.
 - Attended SIAM AN25 in Montreal, Quebec, Canada, July 28&ndash;August 1, 2025.
-- Co-organized ChAMELEON summer school at the University of Houston, TX.
-- Participated in the "Inverse Methods for Complex Systems under Uncertainty ASCR Workshop" sponsored by the U.S. DOE, Washington, DC, June 10&ndash;12, 2025.
 - Co-organized (with A. K. Saibaba (NCState)) a mini-symposium on "Data- and Model-driven Approaches for Inverse Problems" at SIAM AN25 in Montreal.
-- Attended the NSF Computational Mathematics Meeting at the University of Utah, May 8&ndash;9, 2025.
+- Attended ICCOPT in Los Angeles, CA, July 19&ndash;24, 2025.
+- Participated in the "Inverse Methods for Complex Systems under Uncertainty ASCR Workshop" sponsored by the U.S. DOE, Washington, DC, June 10&ndash;12, 2025.
 - Presented work at the TAMIDS SciML Summer School at Texas A&M, May 12&ndash;16, 2025.
-- Co-organized (with L. Cappanera, Y. He, and M. Wang) the CBMS Conference "Research at the Interface of Applied Mathematics and Machine Learning" (NSF Award DMS-2430460).
+- Attended the NSF Computational Mathematics Meeting at the University of Utah, May 8&ndash;9, 2025.
 - Co-organized (with J. Rudi and I.-G. Farcas) a mini-symposium at SIAM CSE25 in Fort Worth, TX, March 3&ndash;7, 2025.
 - Presented research at DTE & AICOMAS in Paris, France, February 17&ndash;21, 2025.
 

@@ -16,3 +16,7 @@ defaults:
       path: ""
     values:
       layout: default
+
+# sitemap.xml and robots.txt; pages with `sitemap: false` are left out
+plugins:
+  - jekyll-sitemap

@@ -27,14 +27,14 @@ The goal of my research is the design of principled and scalable algorithms at t
 
 **Geometry and applications.** Many of the objects I work with &mdash; images, shapes, deformations, and covariance structures &mdash; do not live in flat vector spaces, and respecting their geometry is often what makes an algorithm both meaningful and efficient. These methods are driven by applications in medical imaging and the life sciences, including computational anatomy, biophysical modeling of disease progression, cardiology, and systems biology.
 
-### SCOPA Members
+## SCOPA Members
 
 - **Pegah Amiri**, PhD Student
 - **Christopher Chukwuemeka**, PhD Student
 - **Asikul Islam**, PhD Student
 - **Samundra Regmi**, PhD Student (co-advised with Dr. Charon)
 
-### Former SCOPA Members
+## Former SCOPA Members
 
 <details markdown="1">
 <summary>Click to expand</summary>
@@ -63,7 +63,7 @@ The goal of my research is the design of principled and scalable algorithms at t
 
 </details>
 
-### Support
+## Support
 
 This work is supported by the following awards:
 - NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845) (CAREER Award; 2022-2027)
