@@ -40,9 +40,12 @@ The goal of my research is the design of principled and scalable algorithms at t
 
 ## News
 
-<ul class="news-list">
+{% comment %} The newest `news_count` items of _data/news.yml are listed here;
+the rest are folded by year under "Older News" below. {% endcomment %}
+{% assign news_count = 8 %}
 {% assign sorted_news = site.data.news | sort: "date" | reverse %}
-{% for item in sorted_news %}<li><span class="news-date">{{ item.date | date: "%b %Y" }}</span><span class="news-text">{{ item.text }}</span></li>
+<ul class="news-list">
+{% for item in sorted_news limit: news_count %}<li><span class="news-date">{{ item.date | date: "%b %Y" }}</span><span class="news-text">{{ item.text }}</span></li>
 {% endfor %}</ul>
 
 ## Prospective Students & Advising
@@ -51,22 +54,17 @@ Information on open positions, graduate and undergraduate advising, and **letter
 
 ## Older News
 
-<details markdown="1">
-<summary><strong>2026</strong></summary>
-
-- Gave a talk on &ldquo;Scalable Inversion and Learning with Differential Equations&rdquo; at the Organization of Graduate Students in Mathematics (OGSM), Department of Mathematics, Tufts University, December 2, 2026.
-- Co-chaired (with R. Morrison and R. Willett) the SIAM Conference on Mathematics of Data Science (MDS26), Salt Lake City, UT, November 16&ndash;20, 2026 (more info: [programs](/programs/)).
-- Attended the WCCM-ECCOMAS congress in Munich, Germany, July 19&ndash;24, 2026.
-- Co-organized (with R. White (Sandia), L. L. R. Ramirez, and T. Bui-Thanh) a [workshop](https://www.birs.ca/events/2026/5-day-workshops/26w5632) at Casa Matem&aacute;tica Oaxaca, May 31&ndash;June 5, 2026.
-- Attended ILAS26 at Virginia Tech, Blacksburg, VA, May 18&ndash;22, 2026.
-- Gave a talk at the Department of Mathematics and Statistics at Texas A&M University&ndash;Corpus Christi, May 1, 2026.
-- Gave a talk at the Department of Computational Applied Mathematics and Operations Research (CMOR) at Rice University, March 30, 2026.
-- Co-organized (with R. White (Sandia)) a mini-symposium at SIAM UQ26 in Minneapolis, MN, March 22&ndash;25, 2026.
-- Gave a virtual talk at the HPE Data Science Institute, University of Houston, February 26, 2026.
-- Long-term visitor at the ICERM special semester in Providence, RI, January 20&ndash;April 24, 2026.
-- Gave a talk at the Joint Mathematics Meetings (JMM26), Washington, DC, January 2026.
-
+{% comment %} Items of _data/news.yml past the newest `news_count`, one fold per year. {% endcomment %}
+{% assign fold_year = "" %}
+{% for item in sorted_news offset: news_count %}{% assign item_year = item.date | date: "%Y" %}{% if item_year != fold_year %}{% unless forloop.first %}</ul>
 </details>
+{% endunless %}<details>
+<summary><strong>{{ item_year }}</strong></summary>
+<ul>
+{% assign fold_year = item_year %}{% endif %}<li>{{ item.text }}.</li>
+{% if forloop.last %}</ul>
+</details>
+{% endif %}{% endfor %}
 
 <details markdown="1">
 <summary><strong>2025</strong></summary>

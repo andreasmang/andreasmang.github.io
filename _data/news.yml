@@ -1,19 +1,30 @@
-# News items shown on the home page.
+# News items for the home page, from 2026 on.
 # Sorted newest-first at render time via Liquid; use YYYY-MM-DD for `date`.
 # Convention: use the date of the event itself (first day for multi-day events).
 # For items that are not tied to an event (announcements, appearances in print),
 # use the date of the announcement; day defaults to 01 if only month/year is
 # meaningful.
-# Items whose event has passed are moved to the "Older News" section of index.md.
+# The home page shows the newest items (upcoming ones included) under "News";
+# the rest are folded by year under "Older News" automatically, so nothing is
+# moved by hand: just add new items here. The number shown is `news_count` in
+# index.md. Once an event has passed, put its verb in the past tense
+# ("Co-organizing" -> "Co-organized").
+# News from 2025 and earlier is written out in index.md and on /news/.
 # The `text` field accepts inline HTML.
 
 - date: 2027-06-27
   text: >-
     Co-organizing (with M. Olshanskii (UHouston)) a mini-symposium on
-    "Model Reduction and Scientific Machine Learning for Parametric PDEs"
+    &ldquo;Model Reduction and Scientific Machine Learning for Parametric PDEs&rdquo;
     at <a href="https://coupled2027.cimne.com">COUPLED PROBLEMS 2027</a>
     in Palma de Mallorca (Mallorca Island), Spain,
     June 27&ndash;30, 2027
+
+- date: 2026-12-02
+  text: >-
+    Gave a talk on &ldquo;Scalable Inversion and Learning with Differential
+    Equations&rdquo; at the Organization of Graduate Students in Mathematics
+    (OGSM), Department of Mathematics, Tufts University, December 2, 2026
 
 - date: 2026-11-23
   text: >-
@@ -22,6 +33,12 @@
     Mathematics</em> in memory of Ronald H. W. Hoppe (1951&ndash;2023),
     Volume 34, Issue 4, 2026
 
+- date: 2026-11-16
+  text: >-
+    Co-chaired (with R. Morrison and R. Willett) the SIAM Conference on
+    Mathematics of Data Science (MDS26), Salt Lake City, UT,
+    November 16&ndash;20, 2026 (more info: <a href="/programs/">programs</a>)
+
 - date: 2026-11-02
   text: >-
     Our SIAM News article on SIAM MDS26 (with R. Morrison and
@@ -29,13 +46,59 @@
     changing the mathematics of data science,&rdquo; has appeared:
     <a href="https://www.siam.org/publications/siam-news/articles/mds26-asks-how-artificial-intelligence-is-changing-the-mathematics-of-data-science/">SIAM News Article</a>
 
+- date: 2026-07-19
+  text: >-
+    Attended the WCCM-ECCOMAS congress in Munich, Germany,
+    July 19&ndash;24, 2026
+
+- date: 2026-05-31
+  text: >-
+    Co-organized (with R. White (Sandia), L. L. R. Ramirez, and
+    T. Bui-Thanh) a
+    <a href="https://www.birs.ca/events/2026/5-day-workshops/26w5632">workshop</a>
+    at Casa Matem&aacute;tica Oaxaca, May 31&ndash;June 5, 2026
+
+- date: 2026-05-18
+  text: >-
+    Attended ILAS26 at Virginia Tech, Blacksburg, VA, May 18&ndash;22, 2026
+
+- date: 2026-05-01
+  text: >-
+    Gave a talk at the Department of Mathematics and Statistics at
+    Texas A&amp;M University&ndash;Corpus Christi, May 1, 2026
+
+- date: 2026-03-30
+  text: >-
+    Gave a talk at the Department of Computational Applied Mathematics and
+    Operations Research (CMOR) at Rice University, March 30, 2026
+
+- date: 2026-03-22
+  text: >-
+    Co-organized (with R. White (Sandia)) a mini-symposium at SIAM UQ26 in
+    Minneapolis, MN, March 22&ndash;25, 2026
+
 - date: 2026-03-15
   text: >-
     A SIAM news article for our CBMS Conference hosted at the
     University of Houston last year has appeared:
     <a href="https://www.siam.org/publications/siam-news/articles/cbms-conference-research-at-the-interface-of-applied-mathematics-and-machine-learning/">SIAM News Article</a>
 
+- date: 2026-02-26
+  text: >-
+    Gave a virtual talk at the HPE Data Science Institute, University of
+    Houston, February 26, 2026
+
 - date: 2026-02-01
   text: >-
     Serving as President of the SIAM Coordinating Committee for JMM2027 in
     Chicago, IL
+
+- date: 2026-01-20
+  text: >-
+    Long-term visitor at the ICERM special semester in Providence, RI,
+    January 20&ndash;April 24, 2026
+
+- date: 2026-01-04
+  text: >-
+    Gave a talk at the Joint Mathematics Meetings (JMM26), Washington, DC,
+    January 2026
