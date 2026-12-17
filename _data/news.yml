@@ -12,6 +12,14 @@
 # News from 2025 and earlier is written out in index.md and on /news/.
 # The `text` field accepts inline HTML.
 
+- date: 2027-08-09
+  text: >-
+    Organizing the
+    <a href="https://andreasmang.github.io/chameleonline/">CHAMELEON Summer School</a>
+    &ldquo;From Regularization to Generative Priors&rdquo; at Tufts University,
+    Medford, MA, August 9&ndash;13, 2027 (application deadline: May 14, 2027;
+    details to be announced)
+
 - date: 2027-06-27
   text: >-
     Co-organizing (with M. Olshanskii (UHouston)) a mini-symposium on

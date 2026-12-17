@@ -54,7 +54,7 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 <ul>
   <li>Co-Organizer, BIRS/CMO Workshop &ldquo;Integrating Data- and Physics-Driven Methods for Decision Making under Uncertainty&rdquo;, Casa Matem&aacute;tica Oaxaca (2026)</li>
   <li>Co-Organizer, NSF/CBMS Conference &ldquo;Research at the Interface of Applied Mathematics and Machine Learning&rdquo;, University of Houston (2025)</li>
-  <li>Organizer, ChAMELEON Summer School, University of Houston (2025)</li>
+  <li>Organizer, CHAMELEON Summer School, University of Houston (2025)</li>
   <li>Co-Organizer, Dagstuhl Seminar &ldquo;Inverse Biophysical Modeling and Machine Learning in Personalized Oncology&rdquo;, Schloss Dagstuhl (2023)</li>
 </ul>
 

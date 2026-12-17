@@ -5,6 +5,20 @@ heading: Programs, Workshops & Conferences
 description: Conferences, workshops, and summer schools organized by Andreas Mang, including SIAM MDS26.
 ---
 
+## 2027 CHAMELEON Summer School
+
+**Computational and matHemAtical MEthods in machine LEarning, Optimization and iNference (CHAMELEON)**
+
+Tufts University, August 9&ndash;13, 2027
+
+NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845)
+
+[Summer school webpage](https://andreasmang.github.io/chameleonline/)
+
+The 2027 edition of the CHAMELEON summer school is a one-week, in-person program on inverse problems for graduate students and early-career researchers. Its theme is *from regularization to generative priors*: how prior knowledge enters a reconstruction, from classical regularization to Bayesian, learned, and generative priors. Participation is free of charge. The application deadline is May 14, 2027. Speakers, schedule, and application details will be announced in early 2027.
+
+---
+
 ## 2026 SIAM MDS
 
 **SIAM Conference on Mathematics of Data Science (MDS26)**
@@ -90,9 +104,9 @@ An article describing the conference can be found here: <a href="https://www.sia
 
 ---
 
-## 2025 ChAMELEON Summer School
+## 2025 CHAMELEON Summer School
 
-**Computational and mAthematical MEthods in machine LEarning, Optimization and iNference (ChAMELEON)**
+**Computational and matHemAtical MEthods in machine LEarning, Optimization and iNference (CHAMELEON)**
 
 University of Houston, August 11&ndash;15, 2025
 
@@ -100,7 +114,7 @@ NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845
 
 [Summer school webpage](https://andreasmang.github.io/chameleonline/)
 
-The ChAMELEON summer school provides training in computational and mathematical methods in machine learning, optimization, and inference. It is designed for graduate students and early-career researchers seeking to deepen their understanding of the mathematical foundations underlying modern data science and scientific computing methodologies. The 2025 edition consisted of eight lectures covering inverse problems, spectral operator theory, convex optimization, optimization for machine learning, dynamical systems, and numerical methods, with morning lectures followed by hands-on afternoon sessions, a participant poster session, and research talks by the invited speakers G. Stadler (NYU) and A. Saibaba (NC State). More than 40 participants attended.
+The CHAMELEON summer school provides training in computational and mathematical methods in machine learning, optimization, and inference. It is designed for graduate students and early-career researchers seeking to deepen their understanding of the mathematical foundations underlying modern data science and scientific computing methodologies. The 2025 edition consisted of eight lectures covering inverse problems, spectral operator theory, convex optimization, optimization for machine learning, dynamical systems, and numerical methods, with morning lectures followed by hands-on afternoon sessions, a participant poster session, and research talks by the invited speakers G. Stadler (NYU) and A. Saibaba (NC State). More than 40 participants attended.
 
 ---
 
