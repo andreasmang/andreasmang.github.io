@@ -11,11 +11,13 @@ description: Conferences, workshops, and summer schools organized by Andreas Man
 
 Tufts University, August 9&ndash;13, 2027
 
-NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845)
-
 [Summer school webpage](https://andreasmang.github.io/chameleonline/)
 
+<figure class="program-figure"><a href="https://andreasmang.github.io/chameleonline/"><picture><source srcset="/assets/images/find-the-chameleon-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/images/find-the-chameleon.webp" alt="Five steps from left to right: a cloud of random colored dots gradually turns into the CHAMELEON logo, a curled-up chameleon" width="2000" height="440"></picture></a></figure>
+
 The 2027 edition of the CHAMELEON summer school is a one-week, in-person program on inverse problems for graduate students and early-career researchers. Its theme is *from regularization to generative priors*: how prior knowledge enters a reconstruction, from classical regularization to Bayesian, learned, and generative priors. Participation is free of charge. The application deadline is May 14, 2027. Speakers, schedule, and application details will be announced in early 2027.
+
+{% include nsf-support.html award="2145845" %}
 
 ---
 
@@ -96,11 +98,11 @@ University of Houston, December 8&ndash;12, 2025
 
 [Conference webpage](https://www.math.uh.edu/cbms-amml/)
 
-NSF Award [DMS-2430460](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2430460)
-
 This NSF/CBMS Regional Research Conference focused on research at the interface of applied mathematics and machine learning. The principal lecturer was L. Ruthotto (Emory University), who delivered ten lectures organized into three modules: foundations of machine learning and deep neural networks; the applied mathematics underpinning them, including optimization and regularization; and applications of machine learning to inverse problems and high-dimensional partial differential equations. The lecture series was complemented by contributed talks, a poster session, and panel discussions with participants from academia and industry.
 
 An article describing the conference can be found here: <a href="https://www.siam.org/publications/siam-news/articles/cbms-conference-research-at-the-interface-of-applied-mathematics-and-machine-learning/">SIAM News Article</a>
+
+{% include nsf-support.html award="2430460" %}
 
 ---
 
@@ -110,11 +112,11 @@ An article describing the conference can be found here: <a href="https://www.sia
 
 University of Houston, August 11&ndash;15, 2025
 
-NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845)
-
 [Summer school webpage](https://andreasmang.github.io/chameleonline/)
 
 The CHAMELEON summer school provides training in computational and mathematical methods in machine learning, optimization, and inference. It is designed for graduate students and early-career researchers seeking to deepen their understanding of the mathematical foundations underlying modern data science and scientific computing methodologies. The 2025 edition consisted of eight lectures covering inverse problems, spectral operator theory, convex optimization, optimization for machine learning, dynamical systems, and numerical methods, with morning lectures followed by hands-on afternoon sessions, a participant poster session, and research talks by the invited speakers G. Stadler (NYU) and A. Saibaba (NC State). More than 40 participants attended.
+
+{% include nsf-support.html award="2145845" %}
 
 ---
 

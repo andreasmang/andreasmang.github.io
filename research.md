@@ -6,6 +6,8 @@ description: "Research of Andreas Mang: inverse problems, PDE-constrained optimi
 
 I am a member of the Computational and Applied Mathematics group. I am the head of the **SCOPA** (Simulation, Calibration, Optimization, Prediction & Analysis) group. You can find more information on the [SCOPA webpage](https://scopagroup.github.io). A list of my publications is available [here](/publications/), and a list of my [talks](/vitae/#talks) is on the vitae page.
 
+<div class="group-mark-wrap"><a class="group-mark" href="https://scopagroup.github.io" target="_blank" rel="noopener">{% include scopa-wordmark.svg %}<span class="group-mark-text"><span class="group-mark-label">SCOPA group website</span>scopagroup.github.io</span></a></div>
+
 My key research areas include:
 
 - scientific machine learning and data-driven modeling

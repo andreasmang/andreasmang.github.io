@@ -397,6 +397,32 @@ img.profile-img {
   font-size: 1.02rem;
 }
 
+/* Event artwork on the programs page */
+.program-figure {
+  margin: 1rem 0 1.25rem;
+}
+
+.program-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Funding line with logo (_includes/nsf-support.html) */
+.funding {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.funding img {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  margin: 0;
+}
+
 /* ---------- Lists ---------- */
 
 ul, ol {
@@ -701,6 +727,65 @@ hr {
 
 .social-links svg {
   flex-shrink: 0;
+}
+
+/* ---------- SCOPA Group Wordmark (research) ---------- */
+/* The SC(seeds)PA wordmark is fixed artwork (_includes/scopa-wordmark.svg,
+   the same file as scopagroup.github.io/assets/logo/): Inter ExtraBold
+   outlines with the 160-seed spiral as the O.  Letters and seeds take
+   currentColor, the orange centre stays; the brand blue is #3172AE on
+   light, #8fc0e8-ish on dark.  The SVG carries width/height attributes, so
+   a stale cached stylesheet cannot blow it up. */
+.group-mark-wrap {
+  margin: 1.1rem 0 1rem;
+}
+
+.group-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.group-mark:hover,
+.group-mark:focus {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.group-mark .scopa-wordmark {
+  height: 42px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.group-mark-text {
+  padding-left: 0.9rem;
+  border-left: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.group-mark-label {
+  display: block;
+  color: var(--heading);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.group-mark:hover .group-mark-label,
+.group-mark:focus .group-mark-label {
+  color: var(--accent-hover);
+}
+
+@media (prefers-color-scheme: dark) {
+  .group-mark,
+  .group-mark:hover,
+  .group-mark:focus {
+    color: var(--accent-strong);
+  }
 }
 
 /* ---------- Publications: Filters ---------- */
