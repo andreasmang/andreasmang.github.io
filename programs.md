@@ -114,6 +114,8 @@ University of Houston, August 11&ndash;15, 2025
 
 [Summer school webpage](https://andreasmang.github.io/chameleonline/)
 
+<figure class="program-figure program-logo"><a href="https://andreasmang.github.io/chameleonline/pages/2025-SUMMERSCHOOL.html"><picture><source srcset="/assets/images/chameleonline-2025-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/images/chameleonline-2025.svg" alt="Logo of the 2025 CHAMELEON summer school: a chameleon sitting on a regression line through colored data points" width="1243" height="718"></picture></a></figure>
+
 The CHAMELEON summer school provides training in computational and mathematical methods in machine learning, optimization, and inference. It is designed for graduate students and early-career researchers seeking to deepen their understanding of the mathematical foundations underlying modern data science and scientific computing methodologies. The 2025 edition consisted of eight lectures covering inverse problems, spectral operator theory, convex optimization, optimization for machine learning, dynamical systems, and numerical methods, with morning lectures followed by hands-on afternoon sessions, a participant poster session, and research talks by the invited speakers G. Stadler (NYU) and A. Saibaba (NC State). More than 40 participants attended.
 
 {% include nsf-support.html award="2145845" %}

@@ -408,6 +408,10 @@ img.profile-img {
   height: auto;
 }
 
+.program-logo img {
+  max-width: 300px;
+}
+
 /* Funding line with logo (_includes/nsf-support.html) */
 .funding {
   display: flex;
