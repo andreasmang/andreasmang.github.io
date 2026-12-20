@@ -5,12 +5,16 @@ heading: Curriculum Vitae
 description: "Curriculum vitae of Andreas Mang: appointments, professional preparation, service, talks, and memberships."
 ---
 
-<div class="home-grid">
-<div class="home-bio">
+<h2>Biography</h2>
+
+<div class="cv-bio">
+<img src="/assets/images/profile.jpg" alt="Andreas Mang" class="profile-img cv-bio-photo" width="604" height="806">
+<p>Andreas Mang is an Associate Professor at the Department of Mathematics of Tufts University. He received his PhD from the University of Luebeck (DE) in 2013. Subsequently, he joined the Oden Institute for Computational Engineering and Sciences at The University of Texas at Austin (US) in 2013 for a postdoctoral fellowship. In 2017, he joined the Department of Mathematics at the University of Houston (US), where he was promoted to Associate Professor in 2023. In 2026, he joined the Department of Mathematics at Tufts University (US), where he currently holds a position as an Associate Professor of Mathematics. He heads the SCOPA (Simulation, Calibration, Optimization, Prediction & Analysis) group. His research concerns the design and analysis of principled, scalable algorithms at the interface of machine learning, optimization, and scientific computing that integrate data with simulation to enable data-driven discovery in the applied sciences. His interests include inverse problems and PDE-constrained optimization, scientific machine learning and data-driven modeling, numerical optimization, nonlinear optimal control, uncertainty quantification and Bayesian inference, tensor methods, model reduction and surrogate modeling, geometric methods for the analysis of shapes and manifold-valued data, and scalable, parallel, and GPU-accelerated algorithms. A central theme of his work is bringing the standards of numerical analysis (stability, structure preservation, and a rigorous accounting of uncertainty) to methods that learn from data. Much of this work is driven by applications in medical imaging and the life sciences, and is released as open-source software that scales from a workstation to a supercomputer. In 2022, he received the NSF CAREER award.</p>
+</div>
 
 <h2>Professional Appointments</h2>
 
-<table>
+<table class="cv-table">
   <thead>
     <tr><th>Period</th><th>Position</th></tr>
   </thead>
@@ -23,21 +27,15 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 
 <h2>Professional Preparation</h2>
 
-<table>
+<table class="cv-table">
   <thead>
     <tr><th>Period</th><th>Position</th></tr>
   </thead>
   <tbody>
     <tr><td>05/13 &ndash; 08/17</td><td><strong>Postdoctoral Fellow</strong>, Oden Institute for Computational Engineering and Sciences, University of Texas at Austin</td></tr>
-    <tr><td>11/09 &ndash; 04/13</td><td><strong>PhD in Engineering Sciences</strong> (Dr.-Ing), University of Luebeck, Germany</td></tr>
+    <tr><td>11/09 &ndash; 04/13</td><td><strong>PhD in Engineering Sciences</strong> (Dr.-Ing.), University of Luebeck, Germany</td></tr>
   </tbody>
 </table>
-
-</div>
-<div class="home-photo">
-  <img src="/assets/images/profile.jpg" alt="Andreas Mang" class="profile-img" width="604" height="806">
-</div>
-</div>
 
 <h2>Other Positions and Activities</h2>
 
@@ -59,13 +57,6 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 </ul>
 
 <p>Details on these and other activities are on the <a href="/programs/">programs page</a>.</p>
-
-<details markdown="1">
-<summary>Narrative Resume</summary>
-
-Andreas Mang is an Associate Professor at the Department of Mathematics of Tufts University. He received his PhD from the University of Luebeck (DE) in 2013. Subsequently, he joined the Oden Institute for Computational Engineering and Sciences at The University of Texas at Austin (US) in 2013 for a postdoctoral fellowship. In 2017, he joined the Department of Mathematics at the University of Houston (US), where he was promoted to Associate Professor in 2023. In 2026, he joined the Department of Mathematics at Tufts University (US), where he currently holds a position as an Associate Professor of Mathematics. He heads the SCOPA (Simulation, Calibration, Optimization, Prediction & Analysis) group. His research concerns the design and analysis of principled, scalable algorithms at the interface of machine learning, optimization, and scientific computing that integrate data with simulation to enable data-driven discovery in the applied sciences. His interests include inverse problems and PDE-constrained optimization, scientific machine learning and data-driven modeling, numerical optimization, nonlinear optimal control, uncertainty quantification and Bayesian inference, tensor methods, model reduction and surrogate modeling, geometric methods for the analysis of shapes and manifold-valued data, and scalable, parallel, and GPU-accelerated algorithms. A central theme of his work is bringing the standards of numerical analysis (stability, structure preservation, and a rigorous accounting of uncertainty) to methods that learn from data. Much of this work is driven by applications in medical imaging and the life sciences, and is released as open-source software that scales from a workstation to a supercomputer. In 2022, he received the NSF CAREER award.
-
-</details>
 
 <h2 id="talks">Talks</h2>
 

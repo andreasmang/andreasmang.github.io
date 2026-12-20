@@ -4,10 +4,12 @@
 # For items that are not tied to an event (announcements, appearances in print),
 # use the date of the announcement; day defaults to 01 if only month/year is
 # meaningful.
-# The home page shows the newest items (upcoming ones included) under "News";
-# the rest are folded by year under "Older News" automatically, so nothing is
-# moved by hand: just add new items here. The number shown is `news_count` in
-# index.md. Once an event has passed, put its verb in the past tense
+# The home page lists under "News" every upcoming item and every item dated
+# within the last `news_days` days (about 8 months) before the site was built,
+# and never fewer than the newest `news_min` items; both are set in index.md.
+# The rest are folded by year under "Older News" automatically, so nothing is
+# moved by hand: just add new items here. The window moves with each rebuild,
+# i.e. each push. Once an event has passed, put its verb in the past tense
 # ("Co-organizing" -> "Co-organized").
 # News from 2025 and earlier is written out in index.md and on /news/.
 # The `text` field accepts inline HTML.
@@ -40,6 +42,13 @@
   text: >-
     Attending the SIAM Conference on Computational Science and Engineering
     (CSE27) in Pittsburgh, PA, February 22&ndash;26, 2027
+
+- date: 2027-01-12
+  text: >-
+    Attending the
+    <a href="https://meetings.ams.org/math/jmm2027/meetingapp.cgi">Joint Mathematics Meetings (JMM 2027)</a>
+    in Chicago, IL, January 12&ndash;15, 2027, as President of the SIAM
+    Coordinating Committee for the Joint Mathematics Meetings
 
 - date: 2026-12-02
   text: >-

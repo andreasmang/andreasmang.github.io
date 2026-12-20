@@ -191,7 +191,7 @@ Below you can find a few references that I recommend related to either my resear
 <details markdown="1">
 <summary><strong>Optimization</strong></summary>
 
-- L. D. Berkovitz, *Convexity and Optimization in R^n*, John Wiley and Sons, 2002.
+- L. D. Berkovitz, *Convexity and Optimization in &#8477;<sup>n</sup>*, John Wiley and Sons, 2002.
 - S. Boyd and L. Vandenberghe, *Convex Optimization*, Cambridge University Press, 2004.
 - A. Beck, *Introduction to Nonlinear Optimization*, SIAM, 2014.
 - Y. Nesterov, *Lectures on Convex Optimization*, Springer, 2018.

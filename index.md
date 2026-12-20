@@ -40,13 +40,18 @@ The goal of my research is the design of principled and scalable algorithms at t
 
 ## News
 
-{% comment %} The newest `news_count` items of _data/news.yml are listed here;
-the rest are folded by year under "Older News" below. {% endcomment %}
-{% assign news_count = 8 %}
+{% comment %} Items of _data/news.yml that are upcoming or dated within the last
+`news_days` days before the build are listed here, and never fewer than the
+newest `news_min` items; the rest are folded by year under "Older News" below.
+The window moves with each rebuild (each push). {% endcomment %}
+{% assign news_days = 240 %}
+{% assign news_min = 6 %}
+{% assign news_window = news_days | times: 86400 %}
+{% assign news_since = site.time | date: "%s" | minus: news_window | date: "%Y-%m-%d" %}
 {% assign sorted_news = site.data.news | sort: "date" | reverse %}
 <ul class="news-list">
-{% for item in sorted_news limit: news_count %}<li><span class="news-date">{{ item.date | date: "%b %Y" }}</span><span class="news-text">{{ item.text }}</span></li>
-{% endfor %}</ul>
+{% for item in sorted_news %}{% assign item_day = item.date | date: "%Y-%m-%d" %}{% if item_day >= news_since or forloop.index <= news_min %}<li><span class="news-date">{{ item.date | date: "%b %Y" }}</span><span class="news-text">{{ item.text }}.</span></li>
+{% endif %}{% endfor %}</ul>
 
 ## Prospective Students & Advising
 
@@ -54,17 +59,17 @@ Information on open positions, graduate and undergraduate advising, and **letter
 
 ## Older News
 
-{% comment %} Items of _data/news.yml past the newest `news_count`, one fold per year. {% endcomment %}
+{% comment %} Items of _data/news.yml not listed under "News", one fold per year. {% endcomment %}
 {% assign fold_year = "" %}
-{% for item in sorted_news offset: news_count %}{% assign item_year = item.date | date: "%Y" %}{% if item_year != fold_year %}{% unless forloop.first %}</ul>
+{% for item in sorted_news %}{% assign item_day = item.date | date: "%Y-%m-%d" %}{% unless item_day >= news_since or forloop.index <= news_min %}{% assign item_year = item.date | date: "%Y" %}{% if item_year != fold_year %}{% if fold_year != "" %}</ul>
 </details>
-{% endunless %}<details>
+{% endif %}<details>
 <summary><strong>{{ item_year }}</strong></summary>
 <ul>
 {% assign fold_year = item_year %}{% endif %}<li>{{ item.text }}.</li>
-{% if forloop.last %}</ul>
+{% endunless %}{% endfor %}{% if fold_year != "" %}</ul>
 </details>
-{% endif %}{% endfor %}
+{% endif %}
 
 <details markdown="1">
 <summary><strong>2025</strong></summary>

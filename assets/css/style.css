@@ -187,6 +187,11 @@ strong { color: var(--heading); }
   list-style: none;
   display: flex;
   gap: 0.15rem;
+  margin: 0;
+}
+
+.nav-menu li {
+  margin: 0;
 }
 
 .nav-link {
@@ -310,6 +315,10 @@ strong { color: var(--heading); }
   max-width: 960px;
   margin: 0 auto;
   padding: 2rem 1.5rem;
+}
+
+.content-container > :first-child {
+  margin-top: 0;
 }
 
 /* ---------- Two-Column Layout (Home / Vitae) ---------- */
@@ -656,52 +665,41 @@ hr {
 }
 
 
-/* ---------- Contact Table ---------- */
+/* ---------- Vitae: Biography and Tables ---------- */
 
-.contact-table,
-.home-bio table {
-  width: auto;
-  margin-bottom: 1rem;
-  border: none;
+.cv-bio {
+  display: flow-root; /* contain the floated photo */
 }
 
-.contact-table thead,
-.home-bio table thead {
+img.cv-bio-photo {
+  float: right;
+  width: 150px;
+  margin: 0.35rem 0 0.75rem 1.5rem;
+}
+
+.cv-table {
+  width: auto;
+  margin-bottom: 1rem;
+}
+
+.cv-table thead {
   display: none;
 }
 
-.contact-table td,
-.home-bio table td,
-.home-bio table tbody td {
-  padding: 0.3rem 0.6rem 0.3rem 0;
+.cv-table tbody td {
+  padding: 0.3rem 1.2rem 0.3rem 0;
   border: none;
-  border-bottom: none;
-  background: none;
   vertical-align: top;
 }
 
-.contact-table tr,
-.contact-table tbody tr,
-.contact-table tbody tr:nth-child(odd),
-.contact-table tbody tr:nth-child(even),
-.home-bio table tr,
-.home-bio table tbody tr,
-.home-bio table tbody tr:nth-child(odd),
-.home-bio table tbody tr:nth-child(even) {
-  background: none !important;
-}
-
-.contact-table tr:hover,
-.contact-table tbody tr:hover,
-.home-bio table tr:hover,
-.home-bio table tbody tr:hover {
-  background: none !important;
-}
-
-.contact-table td:first-child,
-.home-bio table td:first-child {
+.cv-table td:first-child {
   white-space: nowrap;
-  padding-right: 1.2rem;
+}
+
+.cv-table tbody tr,
+.cv-table tbody tr:nth-child(odd),
+.cv-table tbody tr:hover {
+  background: none;
 }
 
 /* ---------- Social / Profile Links ---------- */
@@ -960,6 +958,10 @@ hr {
     display: flex;
   }
 
+  .nav-brand {
+    flex: 1;
+  }
+
   .nav-link {
     padding: 0.6rem 1.25rem;
     font-size: 0.95rem;
@@ -995,8 +997,14 @@ hr {
 
   .home-grid .home-photo {
     flex: none;
+    order: -1;
     width: 160px;
     margin: 0 auto;
+  }
+
+  img.cv-bio-photo {
+    width: 110px;
+    margin-left: 1rem;
   }
 
   .contact-compact {

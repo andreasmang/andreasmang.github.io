@@ -23,7 +23,7 @@
   category: "preprint"
 
 - title: "VPreg: An optimal control formulation for diffeomorphic image registration based on the variational principle grid generation method"
-  authors: "with Zhongjie Zhou, Bao Zhao & Guojun Liao"
+  authors: "with Zicong Zhou, Baihan Zhao & Guojun Liao"
   venue: "SIAM Journal on Imaging Sciences (in press)"
   year: 2026
   arxiv: "https://arxiv.org/abs/2510.13109"
@@ -101,7 +101,7 @@
   category: "journal"
 
 - title: "Stochastic neural networks for automatic cell tracking in microscopy image sequences of bacterial colonies"
-  authors: "with Saeed Sarmadi, Joel J. Winkle, Razan N. Alnahhas, Matthew R. Bennett, Kresimir Josic & Robert Azencott"
+  authors: "with Saeed Sarmadi, James J. Winkle, Razan N. Alnahhas, Matthew R. Bennett, Kresimir Josic & Robert Azencott"
   venue: "Mathematical and Computational Applications, 27(2):22, 2022"
   year: 2022
   doi: "https://doi.org/10.3390/mca27020022"
@@ -249,7 +249,7 @@
   category: "book"
 
 - title: "Biophysical modeling of brain tumor progression: From unconditionally stable explicit time integration to an inverse problem with parabolic PDE constraints for model calibration"
-  authors: "with A. Toma, T. A. Schuetz, S. Becker, C. Mohr, T. Eckey, D. Petersen & T. M. Buzug"
+  authors: "with A. Toma, T. A. Schuetz, S. Becker, T. Eckey, C. Mohr, D. Petersen & T. M. Buzug"
   venue: "Medical Physics, 39(7):4444-4459, 2012"
   year: 2012
   doi: "https://doi.org/10.1118/1.4722749"

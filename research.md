@@ -68,11 +68,11 @@ The goal of my research is the design of principled and scalable algorithms at t
 ## Support
 
 This work is supported by the following awards:
-- NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2145845) (CAREER Award; 2022-2027)
-- NSF Award [DMS-2430460](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2430460) (2025)
-- NSF Award [DMS-2012825](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2012825) (2020-2025)
-- NSF Award [DMS-2009923](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2009923) (2020-2024)
-- NSF Award [DMS-1854853](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1854853) (2019-2023)
+- NSF Award [DMS-2145845](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2145845) (CAREER Award; 2022-2027)
+- NSF Award [DMS-2430460](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2430460) (2025)
+- NSF Award [DMS-2012825](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2012825) (2020-2025)
+- NSF Award [DMS-2009923](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2009923) (2020-2024)
+- NSF Award [DMS-1854853](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1854853) (2019-2023)
 - Simons Foundation Award 586055 (2018-2019)
 - NVIDIA Corporation
 - UH DOR GEAR Award 2025
