@@ -137,6 +137,30 @@ a:focus {
 
 strong { color: var(--heading); }
 
+/* ---------- Skip Link ---------- */
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background-color: var(--accent-fill);
+  color: var(--on-accent);
+  border-radius: 0 0 6px 6px;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 0;
+  color: var(--on-accent);
+  text-decoration: none;
+}
+
+main:focus {
+  outline: none;
+}
+
 /* ---------- Navbar ---------- */
 
 .navbar {

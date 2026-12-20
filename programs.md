@@ -100,7 +100,7 @@ University of Houston, December 8&ndash;12, 2025
 
 This NSF/CBMS Regional Research Conference focused on research at the interface of applied mathematics and machine learning. The principal lecturer was L. Ruthotto (Emory University), who delivered ten lectures organized into three modules: foundations of machine learning and deep neural networks; the applied mathematics underpinning them, including optimization and regularization; and applications of machine learning to inverse problems and high-dimensional partial differential equations. The lecture series was complemented by contributed talks, a poster session, and panel discussions with participants from academia and industry.
 
-An article describing the conference can be found here: <a href="https://www.siam.org/publications/siam-news/articles/cbms-conference-research-at-the-interface-of-applied-mathematics-and-machine-learning/">SIAM News Article</a>
+A <a href="https://www.siam.org/publications/siam-news/articles/cbms-conference-research-at-the-interface-of-applied-mathematics-and-machine-learning/">SIAM News article</a> describes the conference.
 
 {% include nsf-support.html award="2430460" %}
 

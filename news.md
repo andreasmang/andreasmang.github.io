@@ -1,10 +1,60 @@
 ---
 layout: default
 title: News Archive
-description: Archive of older news, talks, and activities by Andreas Mang.
+description: Archive of news, talks, and activities by Andreas Mang.
 ---
 
-This page archives news from 2023 and earlier. For recent updates, see the [home page](/).
+Past news, by year. For upcoming events and the latest news, see the [home page](/).
+
+{% comment %} Past items of _data/news.yml (2026 on), one fold per year, newest
+year open; 2025 and earlier are written out below. {% endcomment %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign past_news = site.data.news | sort: "date" | reverse %}
+{% assign fold_year = "" %}
+{% for item in past_news %}{% assign item_day = item.date | date: "%Y-%m-%d" %}{% if item_day < today %}{% assign item_year = item.date | date: "%Y" %}{% if item_year != fold_year %}{% if fold_year != "" %}</ul>
+</details>
+{% endif %}<details{% if fold_year == "" %} open{% endif %}>
+<summary><strong>{{ item_year }}</strong></summary>
+<ul>
+{% assign fold_year = item_year %}{% endif %}<li>{{ item.text }}.</li>
+{% endif %}{% endfor %}{% if fold_year != "" %}</ul>
+</details>
+{% endif %}
+
+<details markdown="1">
+<summary><strong>2025</strong></summary>
+
+- Co-organized (with L. Cappanera, Y. He, and M. Wang) the CBMS Conference "Research at the Interface of Applied Mathematics and Machine Learning" (NSF Award DMS-2430460), University of Houston, December 8&ndash;12, 2025.
+- Attended the IMSI workshop "Optimal Control and Decision Making Under Uncertainty for Digital Twins" in Chicago, IL, October 27&ndash;31, 2025.
+- Co-organized (with E. Hartman and N. Charon (UHouston)) a mini-symposium on "Recent Advances in High-Dimensional and Geometric Data Analysis" at the 2025 SIAM TX-LA Annual Meeting in Austin, TX, September 26&ndash;28, 2025.
+- Jannatul Chhoa successfully defended her dissertation in August 2025.
+- Co-organized CHAMELEON summer school at the University of Houston, TX, August 11&ndash;15, 2025.
+- Attended SIAM AN25 in Montreal, Quebec, Canada, July 28&ndash;August 1, 2025.
+- Co-organized (with A. K. Saibaba (NCState)) a mini-symposium on "Data- and Model-driven Approaches for Inverse Problems" at SIAM AN25 in Montreal.
+- Attended ICCOPT in Los Angeles, CA, July 19&ndash;24, 2025.
+- Participated in the "Inverse Methods for Complex Systems under Uncertainty ASCR Workshop" sponsored by the U.S. DOE, Washington, DC, June 10&ndash;12, 2025.
+- Presented work at the TAMIDS SciML Summer School at Texas A&M, May 12&ndash;16, 2025.
+- Attended the NSF Computational Mathematics Meeting at the University of Utah, May 8&ndash;9, 2025.
+- Co-organized (with J. Rudi and I.-G. Farcas) a mini-symposium at SIAM CSE25 in Fort Worth, TX, March 3&ndash;7, 2025.
+- Presented research at DTE & AICOMAS in Paris, France, February 17&ndash;21, 2025.
+
+</details>
+
+<details markdown="1">
+<summary><strong>2024</strong></summary>
+
+- Co-organized a mini-symposium (with M. Chung (Emory)) at SIAM MDS24, Atlanta, GA, October 21&ndash;25, 2024.
+- Co-organized a mini-symposium (with D. Onofrei (UHouston)) at SIAM TX-LA, Baylor University, Waco, TX, October 11&ndash;13, 2024.
+- Presented research at MOPTA at Lehigh University, Bethlehem, PA, August 14&ndash;16, 2024.
+- Presented research at the INFORMS Optimization Society Conference at Rice University, Houston, TX.
+- Co-organized (with A. Arnold (WPI)) a mini-symposium at CMBE, George Mason University, Arlington, VA.
+- Co-organized (with J. Modersitzki (ULuebeck) and J. Lellmann (ULuebeck)) a mini-symposium at SIAM IS, Atlanta, GA.
+- Co-organized (with E. Newman (Emory) and S. Gamble (NREL)) a mini-symposium at SIAM IS, Atlanta, GA.
+- Presented work on CLAIRE at SIAM UQ24, Trieste, IT, February 27&ndash;March 1, 2024.
+- Co-organized (with A. Arnold (WPI)) a mini-symposium at SIAM UQ24, Trieste, IT.
+- Organized a SIAM Minisymposium at JMM24, San Francisco, January 3&ndash;6, 2024.
+
+</details>
 
 <details markdown="1">
 <summary><strong>2023</strong></summary>

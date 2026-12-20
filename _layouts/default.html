@@ -27,15 +27,34 @@
   <meta property="og:url" content="{{ canonical_url }}">
   <meta property="og:image" content="{{ og_image }}">
 
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="{{ full_title }}">
   <meta name="twitter:description" content="{{ page_description }}">
   <meta name="twitter:image" content="{{ og_image }}">
+{% if page.url == '/' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andreas Mang",
+    "jobTitle": "Associate Professor of Mathematics",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Tufts University", "url": "https://www.tufts.edu" },
+    "url": "{{ '/' | absolute_url }}",
+    "image": "{{ og_image }}",
+    "sameAs": [
+      "https://scholar.google.com/citations?user=CJc0_msAAAAJ",
+      "https://orcid.org/0000-0003-4605-3290",
+      "https://github.com/andreasmang"
+    ]
+  }
+  </script>
+{% endif %}
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   {% include nav.html %}
   {% include header.html %}
-  <main class="site-content">
+  <main id="main" class="site-content" tabindex="-1">
     <div class="content-container">
       {{ content }}
     </div>

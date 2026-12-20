@@ -4,14 +4,14 @@
 # For items that are not tied to an event (announcements, appearances in print),
 # use the date of the announcement; day defaults to 01 if only month/year is
 # meaningful.
-# The home page lists under "News" every upcoming item and every item dated
-# within the last `news_days` days (about 8 months) before the site was built,
-# and never fewer than the newest `news_min` items; both are set in index.md.
-# The rest are folded by year under "Older News" automatically, so nothing is
-# moved by hand: just add new items here. The window moves with each rebuild,
-# i.e. each push. Once an event has passed, put its verb in the past tense
-# ("Co-organizing" -> "Co-organized").
-# News from 2025 and earlier is written out in index.md and on /news/.
+# The home page lists every upcoming item under "Upcoming" (soonest first) and,
+# under "Recent", the past items dated within the last `news_days` days (about
+# 8 months) before the site was built, never fewer than `news_min` of them;
+# both are set in index.md. Every past item is also listed by year on the
+# /news/ archive (news.md). Nothing is moved by hand: just add new items here.
+# The lists are recomputed on each rebuild, i.e. each push. Once an event has
+# passed, put its verb in the past tense ("Co-organizing" -> "Co-organized").
+# News from 2025 and earlier is written out in news.md.
 # The `text` field accepts inline HTML.
 
 - date: 2027-08-09

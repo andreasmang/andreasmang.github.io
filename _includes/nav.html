@@ -5,13 +5,13 @@
         <img src="{{ '/assets/images/brand-icon.png' | relative_url }}" alt="" class="brand-icon" width="28" height="28">
         <span class="brand-text">Andreas Mang</span>
       </a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
       </button>
     </div>
-    <ul class="nav-menu">
+    <ul class="nav-menu" id="nav-menu">
       <li><a href="{{ '/' | relative_url }}" class="nav-link{% if page.url == '/' %} active{% endif %}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
       <li><a href="{{ '/research/' | relative_url }}" class="nav-link{% if page.url contains '/research' %} active{% endif %}"{% if page.url contains '/research' %} aria-current="page"{% endif %}>Research</a></li>
       <li><a href="{{ '/teaching/' | relative_url }}" class="nav-link{% if page.url contains '/teaching' %} active{% endif %}"{% if page.url contains '/teaching' %} aria-current="page"{% endif %}>Teaching</a></li>
