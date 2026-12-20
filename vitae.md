@@ -67,26 +67,21 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 
 <h2 id="talks">Talks</h2>
 
-<p>Invited seminars and conference talks, listed most recent first.</p>
-
-<details markdown="1" open>
-<summary><strong>2026</strong></summary>
-
+{% comment %} One line per talk, most recent first: just add new talks at the top
+of the list. The newest `talks_shown` are listed openly and the rest under
+"Earlier talks". {% endcomment %}
+{% capture talks_md %}
 - *Scalable inversion and learning with differential equations.* OGSM, Tufts University, Medford, MA, 2026.
 - *Tensor-based surrogate models for parametric brain tumor growth dynamics.* WCCM-ECCOMAS, Munich, DE, 2026.
 - *Integrating data- and physics-driven methods for decision making under uncertainty.* BIRS Workshop, Casa Matem&aacute;tica Oaxaca, MX, 2026.
 - *A generalized alternating nonlinear GMRES acceleration method.* ILAS26, Virginia Tech, Blacksburg, VA, 2026.
 - *Manifold-valued data: classification, clustering, and embeddings.* Texas A&M University&ndash;Corpus Christi, TX, 2026.
 - *Principled computational methods informed by Riemannian geometry.* Rice University, Houston, TX, 2026.
+- *Machine learning for UQ in inverse problems governed by nonlinear dynamical systems.* SIAM UQ26, Minneapolis, MN, 2026.
 - *Principled algorithms for model- and data-driven discovery.* HPE Data Science Institute, University of Houston, 2026.
 - *Tensor-based surrogate models for digital twin applications in brain cancer dynamics.* JMM26, Washington, DC, 2026.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2025</strong></summary>
-
 - *Scalable and principled algorithms for scientific computing and data-enabled discovery.* Tufts University, Medford, MA, 2025.
+- *Fast algorithms for inverse transport problems.* University of Houston, 2025.
 - *Fast algorithms for inverse transport problems.* Texas Tech University, Lubbock, TX, 2025.
 - *A generalized alternating nonlinear GMRES acceleration method.* SIAM TX-LA, UT Austin, 2025.
 - *Numerical methods for PDE-based diffeomorphic image registration.* SIAM AN25, Montreal, Canada, 2025.
@@ -94,12 +89,7 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 - *Data- and model-driven approaches for solving inverse problems.* SciML Summer School, Texas A&M, 2025.
 - *Bayesian inference for large scale inverse problems governed by hyperbolic dynamical systems.* SIAM CSE25, Fort Worth, TX, 2025.
 - *Efficient numerical methods for inverse problems governed by transport equations.* DTE & AICOMAS, Paris, FR, 2025.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2024</strong></summary>
-
+- *Fast algorithms for model- and data-informed decision-making.* Mat&bull;AI, University of Houston, 2024.
 - *Deep learning for Bayesian inverse problems governed by nonlinear ODEs.* SIAM MDS24, Atlanta, GA, 2024.
 - *Fast iterative methods for large-scale initial value control problems.* SIAM TX-LA, Baylor University, Waco, TX, 2024.
 - *Fast iterative methods for large-scale initial value control problems.* MOPTA, Lehigh University, Bethlehem, PA, 2024.
@@ -107,12 +97,6 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 - *CLAIRE: Scalable algorithms for diffeomorphic image registration.* SIAM IS24, Atlanta, GA, 2024.
 - *Fast iterative solvers for initial value control problems with application to diffeomorphic image registration.* INFORMS Optimization Society Conference, Rice University, Houston, TX, 2024.
 - *CLAIRE: Scalable algorithms for diffeomorphic image registration.* SIAM UQ24, Trieste, IT, 2024.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2023</strong></summary>
-
 - *Efficient algorithms for inverse problems governed by dynamical systems.* University of Houston, 2023.
 - *Fast algorithms for nonlinear optimal control of geodesic flows of diffeomorphisms.* USNCCM17, Albuquerque, NM, 2023.
 - *Shape classification through the lens of geodesic flows of diffeomorphisms.* BIRS Workshop, BC, Canada, 2023.
@@ -128,43 +112,20 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 - *Deep learning for Bayesian inverse problems governed by nonlinear differential equations.* SIAM CSE23, Amsterdam, NL, 2023.
 - *Scalable algorithms for diffeomorphic image registration.* Dagstuhl Seminar, Wadern, DE, 2023.
 - *CLAIRE: Scalable multi-GPU algorithms for diffeomorphic image registration.* JMM23, Boston, MA, 2023.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2022</strong></summary>
-
 - *Fast algorithms for nonlinear optimal control of geodesic flows of diffeomorphisms.* George Mason University, 2022.
 - *Fast algorithms for diffeomorphic image registration.* SIAM TX-LA, Houston, TX, 2022.
 - *Randomized algorithms for efficient preconditioning and uncertainty quantification in inverse transport problems.* SIAM MDS22, San Diego, CA, 2022.
 - *Fast algorithms for initial value control problems in diffeomorphic registration.* Copper Mountain Conference, 2022.
 - *Fast algorithms for initial value control problems.* SIAM IS22, 2022.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2021</strong></summary>
-
+- *CLAIRE: A scalable multi-GPU solver for diffeomorphic image registration in 3D.* SIAM TX-LA, South Padre Island, TX, 2021.
 - *CLAIRE: Scalable multi-GPU algorithms for diffeomorphic registration in 3D.* SIAM OP21, 2021.
 - *Uncertainty quantification in diffeomorphic image registration.* SIAM AN21, 2021.
 - *Uncertainty quantification for inverse transport problems.* SIAM CSE21, 2021.
 - *Fast algorithms for nonlinear optimal control of geodesic flows of diffeomorphisms.* Oden Seminar, UT Austin, 2021.
 - *Statistical analysis of shapes and shape deformations in 3D.* JMM, 2021.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2020</strong></summary>
-
 - *Classification of 3D shapes and shape deformations.* SIAM TX-LA, 2020.
 - *Fast GPU-accelerated diffeomorphic image registration in 3D.* SIAM IS20, 2020.
 - *Automatic classification of 3D shapes and shape deformations.* SIAM MDS20, 2020.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2019</strong></summary>
-
 - *Estimating oncogenic parameters via biophysical brain tumor growth modeling.* Society for Neuro-Oncology, Phoenix, AZ, 2019.
 - *Fast GPU-accelerated diffeomorphic image registration in 3D.* SIAM TX-LA, SMU, Dallas, TX, 2019.
 - *Fast algorithms for nonlinear optimal control for diffeomorphic registration.* RICAM Workshop, Linz, AT, 2019.
@@ -173,12 +134,6 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 - *Fast diffeomorphic image registration in 3D.* ICIAM, Valencia, ES, 2019.
 - *Fast algorithms for initial value control problems in diffeomorphic image registration.* AIP Conference, Grenoble, FR, 2019.
 - *Diffeomorphic shape matching: Fast algorithms for non-linear optimal control problems.* ENS Paris-Saclay, Cachan, FR, 2019.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2018</strong></summary>
-
 - *Optimal control of PDEs: Application to brain tumor modeling.* AMS Southeastern Sectional, University of Arkansas, Fayetteville, AR, 2018.
 - *Fast algorithms for inverse transport problems.* SIAM Annual Meeting, Portland, OR, 2018.
 - *CLAIRE: A parallel solver for constrained diffeomorphic image registration.* Mint Medical GmbH, Heidelberg, DE, 2018.
@@ -187,45 +142,26 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 - *CLAIRE: A parallel solver for constrained large deformation diffeomorphic image registration.* SIAM IS, Bologna, IT, 2018.
 - *Computational mathematics meets medicine: Formulations, numerics, and parallel computing.* Emory University, 2018.
 - *CLAIRE: A distributed-memory solver for constrained diffeomorphic image registration.* Rice University, 2018.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2017</strong></summary>
-
+- *CLAIRE: A parallel solver for constrained diffeomorphic image registration.* UH Maths Workshop on Diffeomorphic Shape Matching, University of Houston, 2018.
+- *Constrained diffeomorphic image registration: Formulations and numerics.* UH Maths Workshop on Diffeomorphic Shape Matching, University of Houston, 2018.
+- *Inverse problems meet imaging sciences: From applications to parallel computing.* Undergraduate Colloquium, University of Houston, 2017.
 - *Parallel algorithms for optimal control based diffeomorphic image registration.* Houston Imaging Sciences Symposium, Houston, TX, 2017.
 - *Preconditioners for the reduced space Hessian in hyperbolic optimal control problems.* Preconditioning Conference, Vancouver, Canada, 2017.
 - *A distributed-memory Newton-Krylov solver for inverse transport problems.* USNCCM, Montreal, Canada, 2017.
 - *A distributed-memory Newton-Krylov solver for constrained diffeomorphic image registration.* AIP Conference, Hangzhou, CN, 2017.
 - *Parallel algorithms for PDE-constrained optimization problems with hyperbolic constraints.* SIAM CSE, Atlanta, GA, 2017.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2016</strong></summary>
-
 - *PDE-constrained optimization and high-performance computing meets medicine: Applications, formulations, and fast solvers.* University of Houston, 2016.
+- *Distributed-memory large deformation diffeomorphic 3D image registration.* SC16, Salt Lake City, UT, 2016.
 - *A parallel solver for inverse transport problems.* Emory University, 2016.
 - *Fast solvers for constrained diffeomorphic image registration.* SIAM IS, Albuquerque, NM, 2016.
 - *Fast algorithms for diffeomorphic image registration.* OCIP Workshop, TU Munich, 2016.
 - *Efficient evaluation of Hessian operators arising in large-scale inverse transport problems.* SIAM UQ, Lausanne, CH, 2016.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2015</strong></summary>
-
 - *Numerical simulation and optimization in medical imaging.* University of Hamburg, 2015.
 - *Efficient algorithms for optimal control based diffeomorphic image registration.* OCIP Workshop, TU Munich, 2015.
 - *Efficient algorithms for physically constrained diffeomorphic image registration.* SIAM CSE, Salt Lake City, UT, 2015.
 - *Optimal control meets medical imaging sciences: Applications, formulations and fast solvers.* TU Munich, 2015.
-
-</details>
-
-<details markdown="1">
-<summary><strong>2014 and earlier</strong></summary>
-
 - *Efficient algorithms for inverse transport problems.* U of Luebeck, 2014.
+- *Fast solvers for inverse problems with pure advection.* DiaMonD/Eureka Research Seminar, UT Austin, 2014.
 - *Computational tools in neuroimaging: From image computing to personalised modelling via PDE constrained optimisation.* SIEMENS Molecular Imaging, Oxford, UK, 2012.
 - *Personalised image-based modelling of brain tumour progression via PDE constrained optimisation.* UMC Hamburg-Eppendorf, 2012.
 - *From molecular signalling and cellular interactions to personalised modelling of brain cancer progression.* CBBM Neuroimaging Workshop, University of Luebeck, DE, 2012.
@@ -237,7 +173,21 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 - *Medical image registration with application to neuroradiology.* Consortium for Medical Engineering, Luebeck, DE, 2008.
 - *Analysis of brain tumour growth via non-parametric non-rigid image registration.* Philips Research Europe, Hamburg, DE, 2007.
 - *Image registration with application to brain tumour imaging.* University of Luebeck, 2007.
+{% endcapture %}
+{% capture nl %}
+{% endcapture %}
+{% assign talks = talks_md | strip | split: nl %}
+{% assign talks_shown = 10 %}
 
+<p>Invited seminars and conference talks, most recent first.</p>
+
+{% for talk in talks limit: talks_shown %}{{ talk }}
+{% endfor %}
+<details markdown="1">
+<summary>Earlier talks</summary>
+
+{% for talk in talks offset: talks_shown %}{{ talk }}
+{% endfor %}
 </details>
 
 <h2>Memberships</h2>
