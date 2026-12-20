@@ -7,9 +7,13 @@ description: "Curriculum vitae of Andreas Mang: appointments, professional prepa
 
 <h2>Biography</h2>
 
-<div class="cv-bio">
-<img src="/assets/images/profile.jpg" alt="Andreas Mang" class="profile-img cv-bio-photo" width="604" height="806">
+<div class="home-grid">
+<div class="home-bio">
 <p>Andreas Mang is an Associate Professor at the Department of Mathematics of Tufts University. He received his PhD from the University of Luebeck (DE) in 2013. Subsequently, he joined the Oden Institute for Computational Engineering and Sciences at The University of Texas at Austin (US) in 2013 for a postdoctoral fellowship. In 2017, he joined the Department of Mathematics at the University of Houston (US), where he was promoted to Associate Professor in 2023. In 2026, he joined the Department of Mathematics at Tufts University (US), where he currently holds a position as an Associate Professor of Mathematics. He heads the SCOPA (Simulation, Calibration, Optimization, Prediction & Analysis) group. His research concerns the design and analysis of principled, scalable algorithms at the interface of machine learning, optimization, and scientific computing that integrate data with simulation to enable data-driven discovery in the applied sciences. His interests include inverse problems and PDE-constrained optimization, scientific machine learning and data-driven modeling, numerical optimization, nonlinear optimal control, uncertainty quantification and Bayesian inference, tensor methods, model reduction and surrogate modeling, geometric methods for the analysis of shapes and manifold-valued data, and scalable, parallel, and GPU-accelerated algorithms. A central theme of his work is bringing the standards of numerical analysis (stability, structure preservation, and a rigorous accounting of uncertainty) to methods that learn from data. Much of this work is driven by applications in medical imaging and the life sciences, and is released as open-source software that scales from a workstation to a supercomputer. In 2022, he received the NSF CAREER award.</p>
+</div>
+<div class="home-photo">
+  <img src="/assets/images/profile.jpg" alt="Andreas Mang" class="profile-img" width="604" height="806">
+</div>
 </div>
 
 <h2>Professional Appointments</h2>

@@ -665,17 +665,7 @@ hr {
 }
 
 
-/* ---------- Vitae: Biography and Tables ---------- */
-
-.cv-bio {
-  display: flow-root; /* contain the floated photo */
-}
-
-img.cv-bio-photo {
-  float: right;
-  width: 150px;
-  margin: 0.35rem 0 0.75rem 1.5rem;
-}
+/* ---------- Vitae Tables ---------- */
 
 .cv-table {
   width: auto;
@@ -1000,11 +990,6 @@ img.cv-bio-photo {
     order: -1;
     width: 160px;
     margin: 0 auto;
-  }
-
-  img.cv-bio-photo {
-    width: 110px;
-    margin-left: 1rem;
   }
 
   .contact-compact {
